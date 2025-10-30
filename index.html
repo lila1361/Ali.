@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>آزمون تستی لیلا خدادادی</title>
+<style>
+body { font-family: Tahoma, sans-serif; text-align:center; background:#d0e6f7; }
+.container { max-width:600px; margin:auto; background:#fff; padding:20px; border-radius:15px; margin-top:50px; }
+button { padding:10px 20px; margin-top:10px; cursor:pointer; border-radius:10px; font-size:16px; }
+</style>
+</head>
+<body>
+
+<div class="container" id="startPage">
+<h1>سلام لیلا خدادادی!</h1>
+<p>نام و نام خانوادگی خود را وارد کنید:</p>
+<input type="text" id="userName" placeholder="نام و نام خانوادگی">
+<br>
+<button id="startBtn">شروع آزمون</button>
+</div>
+
+<div class="container" id="quizPage" style="display:none;">
+<h1>صفحه آزمون</h1>
+<p>اینجا سوالات نمایش داده می‌شوند.</p>
+</div>
+
+<script>
+const startBtn = document.getElementById('startBtn');
+startBtn.addEventListener('click', () => {
+    const name = document.getElementById('userName').value.trim();
+    if(name === "") { alert("لطفاً نام و نام خانوادگی را وارد کنید."); return; }
+    document.getElementById('startPage').style.display = "none";
+    document.getElementById('quizPage').style.display = "block";
+});
+</script>
+
+</body>
+</html>
